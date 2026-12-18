@@ -1668,7 +1668,8 @@ namespace Alethic.Auth0.Operator.Controllers
                 "callbacks",
                 "allowed_logout_urls",
                 "client_metadata",
-                "enabled_connections"
+                "enabled_connections",
+                "initiate_login_uri"
             };
         }
 
